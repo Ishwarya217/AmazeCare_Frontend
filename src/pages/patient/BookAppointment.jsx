@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import PatientLayout from "../../components/patient/PatientLayout";
+import PatientLayout from "../../components/patient/patientLayout";
 import DoctorList from "../../components/patient/DoctorList";
 import AppointmentForm from "../../components/patient/AppointmentForm";
 import { getDoctors } from "../../services/doctorService";
