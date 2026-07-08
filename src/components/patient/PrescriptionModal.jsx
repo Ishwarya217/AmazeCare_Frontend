@@ -1,4 +1,4 @@
-import "../../styles/prescriptionModal.css";
+import "../../styles/PrescriptionModal.css";
 import {
     FaTimes,
     FaPrescriptionBottleAlt,
