@@ -1,0 +1,41 @@
+.p-dashboard-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+}
+
+.p-loading {
+    padding: 80px;
+    text-align: center;
+    color: #64748b;
+    font-size: 18px;
+}
+
+.p-dashboard-banner {
+    background: linear-gradient( 135deg,
+        #EAF6FF 0%, #D8EEFF 100%
+    );
+    border: 1px solid #D7EAF8;
+    border-radius: 18px;
+    padding: 28px 32px;
+    margin-bottom: 15px;
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.05);
+}
+    .p-dashboard-banner h2{
+    color:#173B6C;
+    font-size:30px;
+    font-weight:700;
+    font-family:"Poppins",sans-serif;
+}
+
+.p-dashboard-banner  p{
+    color:#4B647E;
+    font-size:17px;
+    margin-top:10px;
+    font-family:"Poppins",sans-serif;
+}
+.p-dashboard-banner-wave {
+    font-size: 30px;
+}

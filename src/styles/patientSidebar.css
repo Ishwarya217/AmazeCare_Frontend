@@ -1,0 +1,94 @@
+.p-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 290px;
+    height: 100vh;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 15px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+/* Logo */
+
+.p-sidebar-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 18px 15px 24px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+    .p-sidebar-logo img {
+        width: 235px;
+        height: auto;
+        object-fit: contain;
+        border-radius:8px;
+        margin-bottom: 5px;
+    }
+
+/* Links */
+.p-sidebar-link {
+    margin-top: 4px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    border-radius: 12px;
+    color:#4b5f74;;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all .25s ease;
+}
+
+.p-icon {
+    font-size: 20px;
+    min-width: 20px;
+}
+
+.p-sidebar-link:hover {
+    background: #f2f9fe;
+    transform: translateX(4px);
+}
+
+/* Active */
+
+.p-sidebar-link.active {
+    background:linear-gradient(90deg,#2A86C8,#56B5E8);
+    color:white;
+    border-radius:14px;
+    box-shadow: 0 4px 4px rgba(30,94,255,.35);
+}
+.p-sidebar-link.inactive {
+    background:white;
+    color:#334155;    
+}
+/* Logout */
+
+.p-logout {
+    margin-top: 250px;;
+    background: linear-gradient(90deg,#2a86c8,#56b5e8);
+    color: #ffffff;
+    
+}
+
+    .p-logout:hover {
+        background: #1e5eff;
+        transform: none;
+    }
+
+/* Scrollbar */
+
+.p-sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.p-sidebar::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,.25);
+    border-radius: 10px;
+}

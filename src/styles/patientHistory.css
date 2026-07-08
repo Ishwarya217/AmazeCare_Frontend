@@ -1,0 +1,112 @@
+/* ===========================
+   Patient History Page
+=========================== */
+
+.doctor-history-page {
+    padding: 10px;
+    background: #f6f9fc;
+    min-height: 100vh;
+}
+
+/* ===========================
+   Header
+=========================== */
+
+/* Header */
+
+.doctor-history-header {
+    margin-bottom: 24px;
+}
+
+    .doctor-history-header h2 {
+        font-size: 30px;
+        font-weight: 700;
+        color: #183153;
+        margin-bottom: 6px;
+    }
+
+.doctor-history-header::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    margin-top: 10px;
+    border-radius: 20px;
+    background: linear-gradient(90deg,#2563eb,#38bdf8);
+}
+/* ===========================
+   Grid
+=========================== */
+
+.doctor-history-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 22px;
+    margin-top: 24px;
+}
+
+/* ===========================
+   Loader
+=========================== */
+
+.doctor-history-loader {
+    margin-top: 80px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    color: #64748b;
+}
+
+/* ===========================
+   Empty State
+=========================== */
+
+.doctor-history-empty {
+    margin-top: 80px;
+    text-align: center;
+    padding: 60px 20px;
+    background: #ffffff;
+    border-radius: 18px;
+    border: 1px solid #e7edf6;
+    color: #94a3b8;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width:992px) {
+
+    .doctor-history-page {
+        padding: 20px;
+    }
+
+    .doctor-history-grid {
+        grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+        gap: 24px;
+        align-items:stretch;
+    }
+
+    .doctor-history-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+
+@media (max-width:768px) {
+
+    .doctor-history-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-history-header h2 {
+        font-size: 24px;
+    }
+
+    .doctor-history-header p {
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,142 @@
+.ad-doctor-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15,23,42,.45);
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.ad-doctor-modal {
+    width: 600px;
+    max-width: 95%;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 20px 60px rgba(0,0,0,.15);
+}
+
+.ad-doctor-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 28px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.ad-modal-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+    .ad-modal-title svg {
+        color: #2563eb;
+        font-size: 24px;
+    }
+
+    .ad-modal-title h2 {
+        margin: 0;
+        font-size: 24px;
+        font-weight: 700;
+        color: #1f2937;
+    }
+
+.ad-close-btn {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: #f3f4f6;
+    cursor: pointer;
+    font-size: 18px;
+    transition: .3s;
+}
+
+    .ad-close-btn:hover {
+        background: #ef4444;
+        color: #fff;
+    }
+
+.ad-doctor-form-grid {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+    .ad-doctor-form-grid input {
+        padding: 13px 16px;
+        border: 1px solid #d1d5db;
+        border-radius: 10px;
+        font-size: 15px;
+        transition: .3s;
+    }
+
+        .ad-doctor-form-grid input:focus {
+            outline: none;
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37,99,235,.15);
+        }
+
+.ad-full-width {
+    grid-column: 1/3;
+}
+
+.ad-modal-actions {
+    grid-column: 1/3;
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.ad-cancel-btn {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 10px;
+    background: #e5e7eb;
+    color: #374151;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+    .ad-cancel-btn:hover {
+        background: #d1d5db;
+    }
+
+.ad-submit-btn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+    .ad-submit-btn:hover {
+        background: #1d4ed8;
+    }
+
+@media(max-width:768px) {
+
+    .ad-doctor-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ad-full-width {
+        grid-column: auto;
+    }
+
+    .ad-modal-actions {
+        grid-column: auto;
+    }
+}

@@ -1,0 +1,35 @@
+.consultation-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.consultation-save-btn {
+    min-width: 200px;
+    height: 40px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(
+90deg,
+#2A86C8,
+#56B5E8
+);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+    font-family: "Poppins",sans-serif;
+    box-shadow: 0 8px 20px rgba(37,99,235,.18);
+}
+
+    .consultation-save-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 25px rgba(37,99,235,.28);
+    }
+
+    .consultation-save-btn:disabled {
+        opacity: .7;
+        cursor: not-allowed;
+        transform: none;
+    }

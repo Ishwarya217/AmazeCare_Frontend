@@ -1,0 +1,206 @@
+/* NAVBAR BASE */
+.navbar-section-home {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.85);
+
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+/* WRAPPER */
+.navbar-wrapper-home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    padding: 8px 5%;
+}
+
+/* LOGO */
+.logo-home {
+    height: 70px;
+    cursor: pointer;
+}
+
+/* NAV LINKS */
+.nav-links-home {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+   
+}
+
+    .nav-links-home a {
+        text-decoration: none;
+        font-family: sans-serif;
+        font-size: 17px;
+        color: #1f2937;
+        font-weight: 700;
+        position: relative;
+        transition: 0.3s;
+        letter-spacing: 5%;
+    }
+
+/* HOVER EFFECT */
+.nav-links-home a:hover {
+    color: #2563eb;
+
+}
+
+/* UNDERLINE ANIMATION */
+.nav-links-home a::after {
+    content: "";
+    width: 0;
+    height: 2px;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    background: #2563eb;
+    transition: 0.3s;
+}
+
+    .nav-links-home a:hover::after {
+        width: 100%;
+    }
+
+/* ACTIVE LINK */
+    .nav-links-home .active {
+        color: #2563eb;
+        font-weight: 600;
+    }
+
+        .nav-links-home .active::after {
+            width: 100%;
+        }
+/* EMERGENCY SECTION */
+.emergency-section-home {
+    display: flex;
+    align-items: center;
+    gap: 10px; /*  balanced spacing */
+}
+
+/* ICON */
+.call-icon-home {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.4);
+}
+
+/* TEXT WRAPPER */
+.emergency-text-home {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1.4;
+}
+
+    /* LABEL */
+    .emergency-text-home span {
+        font-size: 17px; 
+        font-weight: 600;
+        color: #6b7280;
+        letter-spacing: 0.5px;
+    }
+
+    /* PHONE NUMBER */
+    .emergency-text-home p {
+        margin: 0;
+        font-size: 16px;
+        font-weight: 600;
+        color: #2563eb;
+        letter-spacing: 0.3px;
+    }
+/* BUTTON WRAPPER */
+.nav-buttons-home {
+    display: flex;
+    gap: 14px;
+}
+
+    /* Remove hyperlink styling */
+    .nav-buttons-home a {
+        text-decoration: none;
+        display: inline-flex;
+    }
+
+        .nav-buttons-home a:hover,
+        .nav-buttons-home a:focus,
+        .nav-buttons-home a:visited,
+        .nav-buttons-home a:active {
+            text-decoration: none;
+        }
+
+/* BASE BUTTON */
+.primary-btn-home,
+.secondary-btn-home {
+    width: 120px;
+    height: 50px;
+    padding: 0 22px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+/* REGISTER BUTTON */
+.primary-btn-home {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: #ffffff;
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+}
+
+    .primary-btn-home:hover {
+        transform: translateY(-2px);
+        background: linear-gradient(135deg, #1d4ed8, #1e40af);
+        box-shadow: 0 8px 20px rgba(37, 99, 235, 0.45);
+    }
+
+    .primary-btn-home:active {
+        transform: scale(0.97);
+    }
+
+/* LOGIN BUTTON */
+.secondary-btn-home {
+    background: #ffffff;
+    color: #2563eb;
+    border: 1.5px solid #2563eb;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.15);
+}
+
+    .secondary-btn-home:hover {
+        background: #eff6ff;
+        color: #1d4ed8;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 16px rgba(37, 99, 235, 0.25);
+    }
+
+    .secondary-btn-home:active {
+        transform: scale(0.97);
+    }
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+
+    .nav-links-home {
+        display: none;
+    }
+
+    .emergency-section-home {
+        display: none;
+    }
+}

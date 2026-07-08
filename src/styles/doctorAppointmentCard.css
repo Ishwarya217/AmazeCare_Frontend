@@ -1,0 +1,213 @@
+.doctor-appointment-card {
+    background: #ffffff;
+    border: 1px solid #e7edf6;
+    border-radius: 18px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    min-height: 290px;
+    box-shadow: 0 4px 14px rgba(15,23,42,.05);
+    transition: all .3s ease;
+}
+
+    .doctor-appointment-card:hover {
+        transform: translateY(-5px);
+        border-color: #2563eb;
+        box-shadow: 0 14px 30px rgba(37,99,235,.12);
+    }
+.doctor-btn-disabled {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #d1d5db;
+    color: #6b7280;
+    cursor: not-allowed;
+    font-weight: 600;
+    font-size: 14px;
+}
+/* ===========================
+   Header
+=========================== */
+
+.doctor-appointment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 14px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #edf2f7;
+}
+
+    .doctor-appointment-header h3 {
+        margin: 0;
+        font-size: 18px;
+        font-weight: 700;
+        color: #0c2d57;
+    }
+
+/* ===========================
+   Body
+=========================== */
+
+.doctor-appointment-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+    .doctor-appointment-body p {
+        margin: 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 18px;
+        padding: 8px 0;
+        border-bottom: 1px solid #f5f7fb;
+    }
+
+        .doctor-appointment-body p:last-child {
+            border-bottom: none;
+        }
+
+    .doctor-appointment-body strong {
+        width: 95px;
+        flex-shrink: 0;
+        color: #94a3b8;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .doctor-appointment-body p span,
+    .doctor-appointment-body p {
+        color: #183153;
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 1.6;
+    }
+
+        .doctor-appointment-body p strong + * {
+            flex: 1;
+            text-align: right;
+            word-break: break-word;
+        }
+
+/* ===========================
+   Footer
+=========================== */
+
+.doctor-appointment-actions {
+    margin-top: auto;
+    padding-top: 18px;
+    display: flex;
+    gap: 12px;
+}
+
+    .doctor-appointment-actions button {
+        flex: 1;
+        height: 46px;
+        border: none;
+        border-radius: 12px;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: .25s ease;
+    }
+
+/* Approve */
+
+.doctor-btn-approve {
+    background: #ecfdf5;
+    color: #35ce6d;
+    border: 1px solid #bbf7d0;
+}
+
+    .doctor-btn-approve:hover {
+        background: #16a34a;
+        color: #ffffff;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(22,163,74,.18);
+    }
+
+/* Reject */
+
+.doctor-btn-reject {
+    background: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+}
+
+    .doctor-btn-reject:hover {
+        background: #dc2626;
+        color: #ffffff;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(220,38,38,.18);
+    }
+
+/* Start Consultation */
+
+.doctor-btn-complete {
+    width: 100%;
+     background: linear-gradient(
+90deg,
+#2A86C8,
+#56B5E8
+);
+    color: #ffffff;
+}
+    .doctor-btn-complete:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 22px rgba(37,99,235,.25);
+    }
+
+/* No Action */
+
+.doctor-no-action {
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    border-radius: 12px;
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width:768px) {
+
+    .doctor-appointment-card {
+        padding: 18px;
+        min-height: auto;
+    }
+
+    .doctor-appointment-header h3 {
+        font-size: 16px;
+    }
+
+    .doctor-appointment-body p {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .doctor-appointment-body strong {
+        width: auto;
+    }
+
+    .doctor-appointment-body p strong + * {
+        text-align: left;
+    }
+
+    .doctor-appointment-actions {
+        flex-direction: column;
+    }
+
+        .doctor-appointment-actions button {
+            width: 100%;
+        }
+}

@@ -1,0 +1,24 @@
+.d-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #f5f7fb;
+}
+
+/* Sidebar Space */
+.d-main-content {
+    flex: 1;
+    margin-left: 290px;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+/* Content Area */
+.d-page-content {
+    margin-top: 70px;
+    padding: 24px;
+    background: #f5f7fb;
+    min-height: calc(100vh - 70px);
+    box-sizing: border-box;
+    overflow-x: hidden;
+}

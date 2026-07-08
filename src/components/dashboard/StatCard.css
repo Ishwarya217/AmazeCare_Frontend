@@ -1,0 +1,253 @@
+/* ===========================
+   ADMIN DASHBOARD
+=========================== */
+
+.ad-dashboard {
+    width: 100%;
+    padding: 10px;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.ad-dashboard-header {
+    background: linear-gradient(
+        135deg,
+        #EAF6FF 0%,
+        #D8EEFF 100%
+    );
+
+    border: 1px solid #D7EAF8;
+    border-radius: 18px;
+    padding: 28px 32px;
+    margin-bottom: 38px;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.05);
+}
+    .ad-dashboard-header h2{
+    color:#173B6C;
+    font-size:32px;
+    font-weight:700;
+    font-family:"Poppins",sans-serif;
+}
+
+.ad-dashboard-header p{
+    color:#4B647E;
+    font-size:17px;
+    margin-top:10px;
+    font-family:"Poppins",sans-serif;
+}
+.ad-wave {
+    font-size: 30px;
+}
+
+/* ===========================
+   GRID
+=========================== */
+
+.ad-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.ad-stat-card{
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    padding:22px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    border:1px solid #E6EEF7;
+
+    box-shadow:
+        0 10px 22px rgba(16,24,40,.06);
+
+    transition:.3s;
+}
+
+.ad-stat-card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+        0 15px 30px rgba(37,99,235,.10);
+}
+
+/* ===========================
+   IMAGE
+=========================== */
+
+.ad-stat-card-image{
+
+    width:85px;
+
+    height:85px;
+
+    border-radius:50%;
+
+    background:#EEF7FF;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    flex-shrink:0;
+}
+
+    .ad-stat-card-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    border-radius:50%;
+}
+
+/* ===========================
+   CONTENT
+=========================== */
+
+.ad-stat-card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+    .ad-stat-card-content span{
+
+    color:#61758D;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    font-family:"Poppins",sans-serif;
+}
+
+    .ad-stat-card-content h2 {
+        margin: 0;
+        font-size: 34px;
+        font-weight: 700;
+        font-family: "Poppins", sans-serif;
+    }
+
+
+    .ad-stat-card:nth-child(1) h2{
+    color:#2196D3;
+}
+
+.ad-stat-card:nth-child(2) h2{
+    color:#25B77C;
+}
+
+.ad-stat-card:nth-child(3) h2{
+    color:#F59E0B;
+}
+
+.ad-stat-card:nth-child(5) h2{
+    color: #0973b9;
+}
+
+.ad-stat-card:nth-child(4) h2{
+    color:#F0526E;
+}
+
+.ad-stat-card:nth-child(1) .ad-stat-card-image{
+    background:#EAF7FF;
+}
+
+.ad-stat-card:nth-child(2) .ad-stat-card-image{
+    background:#EAFBF3;
+}
+
+.ad-stat-card:nth-child(3) .ad-stat-card-image{
+    background:#FFF6E6;
+}
+
+.ad-stat-card:nth-child(4) .ad-stat-card-image{
+    background:#EEF6FF;
+}
+
+.ad-stat-card:nth-child(5) .ad-stat-card-image{
+    background:#FFF1F3;
+}
+/* ===========================
+   LEFT BORDER HOVER COLORS
+=========================== */
+
+.ad-stat-card:nth-child(1) {
+    border-left: 5px solid #2563eb;
+}
+
+.ad-stat-card:nth-child(2) {
+    border-left: 5px solid #10b981;
+}
+
+.ad-stat-card:nth-child(3) {
+    border-left: 5px solid #f59e0b;
+}
+
+.ad-stat-card:nth-child(4) {
+    border-left: 5px solid #ef4444;
+}
+
+.ad-stat-card:nth-child(5) {
+    border-left: 5px solid  #0973b9;;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 768px) {
+
+    .ad-dashboard-header {
+        padding: 20px;
+    }
+
+        .ad-dashboard-header h2 {
+            font-size: 24px;
+        }
+
+    .ad-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ad-stat-card {
+        padding: 18px;
+    }
+
+    .ad-stat-card-image {
+        width: 70px;
+        height: 70px;
+    }
+
+        .ad-stat-card-image img {
+            width: 48px;
+            height: 48px;
+        }
+
+    .ad-stat-card-content h2 {
+        font-size: 28px;
+    }
+}

@@ -1,0 +1,224 @@
+/* ===========================
+   SYSTEM SETTINGS PAGE
+=========================== */
+
+.system-settings-page {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    font-family: "Segoe UI";
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.system-settings-header {
+    margin-bottom: 10px;
+}
+
+    .system-settings-header h2 {
+        color: #183153;
+        margin-bottom: 6px;
+        font-size: 28px;
+        font-weight: 700;
+    }
+
+    .system-settings-header::after {
+        content: "";
+        display: block;
+        width: 70px;
+        height: 4px;
+        margin-top: 10px;
+        border-radius: 20px;
+        background: linear-gradient(90deg,#2563eb,#38bdf8);
+        
+    }
+/* ===========================
+   CARD
+=========================== */
+
+.settings-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    border: 1px solid #eef2f7;
+}
+
+    .settings-card h3 {
+        margin: 0 0 22px;
+        color: #2563eb;
+        font-size: 20px;
+        font-weight: 700;
+        border-bottom: 1px solid #edf2f7;
+        padding-bottom: 12px;
+    }
+
+/* ===========================
+   GRID
+=========================== */
+
+.settings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 22px;
+}
+
+/* ===========================
+   INPUT GROUP
+=========================== */
+
+.settings-group {
+    display: flex;
+    flex-direction: column;
+}
+
+    .settings-group label {
+        margin-bottom: 8px;
+        font-size: 14px;
+        font-weight: 600;
+        color: #334155;
+    }
+
+    .settings-group input {
+        height: 46px;
+        border: 1px solid #dbe4ee;
+        border-radius: 10px;
+        padding: 0 14px;
+        font-size: 15px;
+        transition: all .25s ease;
+        outline: none;
+        background: #ffffff;
+    }
+
+        .settings-group input:focus {
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37,99,235,.12);
+        }
+
+/* ===========================
+   CHECKBOX
+=========================== */
+
+.settings-checkbox {
+    margin-bottom: 18px;
+}
+
+    .settings-checkbox label {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 15px;
+        color: #334155;
+        cursor: pointer;
+    }
+
+    .settings-checkbox input[type="checkbox"] {
+        width: 18px;
+        height: 18px;
+        accent-color: #2563eb;
+        cursor: pointer;
+    }
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.settings-footer {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.settings-save-btn {
+    min-width: 180px;
+    height: 48px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .25s ease;
+}
+
+    .settings-save-btn:hover:not(:disabled) {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 24px rgba(37,99,235,.28);
+    }
+
+    .settings-save-btn:disabled {
+        background: #94a3b8;
+        cursor: not-allowed;
+    }
+
+/* ===========================
+   ALERTS
+=========================== */
+
+.settings-success {
+    background: #ecfdf5;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+    padding: 14px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.settings-error {
+    background: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+    padding: 14px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ===========================
+   LOADING
+=========================== */
+
+.settings-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    font-size: 18px;
+    color: #64748b;
+    font-weight: 600;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 768px) {
+
+    .system-settings-header {
+        padding: 20px;
+    }
+
+    .settings-card {
+        padding: 20px;
+    }
+
+    .settings-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .settings-footer {
+        justify-content: stretch;
+    }
+
+    .settings-save-btn {
+        width: 100%;
+    }
+}

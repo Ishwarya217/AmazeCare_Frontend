@@ -1,0 +1,424 @@
+﻿/* ===========================
+   Doctor Profile Page
+=========================== */
+
+.doctor-profile-container {
+    width: 100%;
+    min-height: 100%;
+    padding-top: 10px;
+    background: #f5f7fb;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.doctor-profile-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    font-size: 22px;
+    font-weight: 600;
+    color: #0f4c81;
+}
+
+/* ===========================
+   Header
+=========================== */
+
+.doctor-profile-header {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-bottom: 20px;
+}
+
+.doctor-avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: linear-gradient(135deg,#2563eb,#0f4c81);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 36px;
+    font-weight: 700;
+    box-shadow: 0 12px 28px rgba(37,99,235,.25);
+}
+
+.doctor-profile-header h2 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    color: #0f4c81;
+}
+
+.doctor-profile-header p {
+    margin-top: 6px;
+    color: #64748b;
+    font-size: 15px;
+}
+
+/* ===========================
+   Success / Error Message
+=========================== */
+
+/* ==========================
+   Success Message
+========================== */
+
+.profile-success {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto 18px auto;
+    padding: 14px 18px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    background: #ecfdf5;
+    border: 1px solid #86efac;
+    border-left: 6px solid #16a34a;
+
+    color: #166534;
+    font-size: 15px;
+    font-weight: 600;
+
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(22,163,74,.12);
+
+    animation: slideDown .4s ease;
+}
+
+.profile-success::before {
+    content: "✓";
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #16a34a;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+/* ==========================
+   Error Message
+========================== */
+/* Success Message */
+
+.doctor-success-message {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto 20px;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #ecfdf5;
+    border: 1px solid #86efac;
+    border-left: 6px solid #16a34a;
+    color: #166534;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(22,163,74,.12);
+    animation: slideDown .35s ease;
+}
+
+    .doctor-success-message svg {
+        font-size: 22px;
+        color: #16a34a;
+        flex-shrink: 0;
+    }
+
+/* Error Message */
+
+.doctor-error-message {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto 20px;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #fef2f2;
+    border: 1px solid #fca5a5;
+    border-left: 6px solid #dc2626;
+    color: #b91c1c;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(220,38,38,.12);
+    animation: slideDown .35s ease;
+}
+
+/* Animation */
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Animation */
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===========================
+   Card
+=========================== */
+
+.doctor-profile-card {
+    width: 100%;
+    max-width: 1000px;
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 28px 32px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 8px 24px rgba(15,76,129,.08);
+    transition: all .35s ease;
+}
+
+    .doctor-profile-card:hover {
+        transform: translateY(-5px) scale(1.01);
+        border-color: #2563eb;
+        box-shadow: 0 20px 45px rgba(37,99,235,.15), 0 10px 20px rgba(15,76,129,.12);
+    }
+
+/* ===========================
+   Sections
+=========================== */
+
+.doctor-section {
+    margin-bottom: 24px;
+}
+
+    .doctor-section h3 {
+        color: #0f4c81;
+        margin-bottom: 16px;
+        padding-bottom: 8px;
+        border-bottom: 2px solid #eef2f7;
+        font-size: 20px;
+        font-weight: 600;
+        font-family: "Segoe UI";
+    }
+
+/* ===========================
+   Grid
+=========================== */
+
+.doctor-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 18px;
+    margin-bottom: 16px;
+}
+
+/* ===========================
+   Form Controls
+=========================== */
+
+.doctor-form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+    .doctor-form-group label {
+        margin-bottom: 6px;
+        font-size: 14px;
+        font-weight: 600;
+        color: #374151;
+    }
+
+    .doctor-form-group input {
+        width: 100%;
+        padding: 10px 14px;
+        border: 1px solid #d1d5db;
+        border-radius: 8px;
+        background: #ffffff;
+        font-size: 14px;
+        font-family: "Segoe UI";
+        font-weight: 600;
+        transition: .25s ease;
+    }
+
+        .doctor-form-group input:focus {
+            outline: none;
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37,99,235,.12);
+        }
+
+/* ===========================
+   Availability Switch
+=========================== */
+
+.availability-container {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 42px;
+}
+
+.switch {
+    position: relative;
+    width: 56px;
+    height: 30px;
+    display: inline-block;
+}
+
+    .switch input {
+        display: none;
+    }
+
+.slider {
+    position: absolute;
+    inset: 0;
+    background: #d1d5db;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+    .slider::before {
+        content: "";
+        position: absolute;
+        width: 24px;
+        height: 24px;
+        left: 3px;
+        top: 3px;
+        border-radius: 50%;
+        background: #fff;
+        transition: .3s;
+        box-shadow: 0 2px 8px rgba(0,0,0,.15);
+    }
+
+.switch input:checked + .slider {
+    background: #22c55e;
+}
+
+    .switch input:checked + .slider::before {
+        transform: translateX(26px);
+    }
+
+.available-text {
+    color: #15803d;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.unavailable-text {
+    color: #dc2626;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+/* ===========================
+   Button
+=========================== */
+
+.doctor-update-btn {
+    display: block;
+    margin: 10px auto 0;
+    min-width: 220px;
+    background: linear-gradient(90deg,#1e5eff,#4f8cff);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+    .doctor-update-btn:hover:not(:disabled) {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 24px rgba(37,99,235,.25);
+    }
+
+    .doctor-update-btn:disabled {
+        background: #94a3b8;
+        cursor: not-allowed;
+        box-shadow: none;
+    }
+
+/* ===========================
+   Animation
+=========================== */
+
+@keyframes fadeDown {
+
+    from {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width:900px) {
+
+    .doctor-profile-container {
+        padding: 16px;
+    }
+
+    .doctor-profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .doctor-profile-card {
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    .doctor-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-section h3 {
+        font-size: 18px;
+    }
+
+    .doctor-avatar {
+        width: 80px;
+        height: 80px;
+        font-size: 30px;
+    }
+
+    .doctor-update-btn {
+        width: 100%;
+    }
+}

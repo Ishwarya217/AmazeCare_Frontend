@@ -1,0 +1,147 @@
+.doctor-history-card {
+    background: #ffffff;
+    border: 1px solid #edf2f7;
+    border-radius: 16px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    min-height: 255px;
+    transition: .25s ease;
+    box-shadow: 0 4px 12px rgba(15,23,42,.05);
+}
+
+    .doctor-history-card:hover {
+        transform: translateY(-3px);
+        border-color: #dbeafe;
+        box-shadow: 0 10px 24px rgba(37,99,235,.10);
+    }
+
+/* ==========================
+   Header
+========================== */
+
+.doctor-history-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+    gap: 18px;
+}
+
+    .doctor-history-card-top h3 {
+        margin: 0;
+        font-size: 18px;
+        font-weight: 700;
+        color: #0f172a;
+        
+    }
+
+    .doctor-history-card-top span {
+        padding: 6px 14px;
+        border-radius: 999px;
+        background: #e0f2fe;
+        color: #0284c7;
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+/* ==========================
+   Details
+========================== */
+
+.doctor-history-card p {
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 8px 0;
+}
+
+    .doctor-history-card p strong {
+        width: 95px;
+        flex-shrink: 0;
+        color: #94a3b8;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .doctor-history-card p span {
+        flex: 1;
+        text-align: right;
+        color: #0f172a;
+        font-size: 14px;
+        font-weight: 600;
+        word-break: break-word;
+        margin-bottom: 5px;
+    }
+
+/* ==========================
+   Button
+========================== */
+
+.doctor-history-view-btn {
+    margin-top: auto;
+    width: 100%;
+    height: 46px;
+    border: none;
+    border-radius: 12px;
+     background: linear-gradient(
+90deg,
+#2A86C8,
+#56B5E8
+);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .25s ease;
+    margin-bottom:5px;
+}
+
+    .doctor-history-view-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 18px rgba(37,99,235,.22);
+    }
+
+    .doctor-history-view-btn:active {
+        transform: scale(.98);
+    }
+
+/* ==========================
+   Responsive
+========================== */
+
+@media (max-width:768px) {
+
+    .doctor-history-card {
+        padding: 18px;
+        min-height: auto;
+    }
+
+    .doctor-history-card-top {
+        margin-bottom: 18px;
+    }
+
+        .doctor-history-card-top h3 {
+            font-size: 16px;
+        }
+
+    .doctor-history-card p {
+        flex-direction: column;
+        gap: 4px;
+        padding: 6px 0;
+    }
+
+        .doctor-history-card p strong {
+            width: auto;
+        }
+
+        .doctor-history-card p span {
+            text-align: left;
+        }
+
+    .doctor-history-view-btn {
+        height: 44px;
+    }
+}

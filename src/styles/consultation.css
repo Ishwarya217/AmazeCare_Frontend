@@ -1,0 +1,97 @@
+.consultation-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 10px;
+    background: #f8fafc;
+    min-height: 100vh;
+}
+
+/* Header */
+
+.consultation-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 0 6px;
+}
+
+    .consultation-header h2 {
+        margin: 0;
+        font-size: 30px;
+        font-weight: 700;
+        color: #183153;
+        letter-spacing: .3px;
+        position: relative;
+    }
+
+        .consultation-header h2::after {
+            content: "";
+            display: block;
+            width: 72px;
+            height: 4px;
+            margin-top: 8px;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #2563eb, #38bdf8);
+        }
+
+   
+/* Common Card */
+
+.consultation-page > div:not(.consultation-header) {
+    background: #fff;
+    border: 1px solid #e7edf6;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 8px 24px rgba(15,23,42,.05);
+}
+
+/* Section Titles */
+
+.section-title {
+    margin: 0 0 20px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #0c2d57;
+}
+
+    .section-title::after {
+        content: "";
+        display: block;
+        width: 55px;
+        height: 4px;
+        margin-top: 8px;
+        border-radius: 20px;
+        background: #2563eb;
+    }
+
+/* Responsive */
+
+@media (max-width:992px) {
+
+    .consultation-page {
+        padding: 20px;
+    }
+
+    .consultation-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+
+@media (max-width:768px) {
+
+    .consultation-page {
+        padding: 16px;
+    }
+
+    .consultation-header {
+        padding: 20px;
+    }
+
+        .consultation-header h2 {
+            font-size: 22px;
+        }
+}

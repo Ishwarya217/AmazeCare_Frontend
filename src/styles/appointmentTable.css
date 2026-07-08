@@ -1,0 +1,232 @@
+/* =====================================================
+   CARD
+===================================================== */
+
+.p-card {
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #edf2f7;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+/* =====================================================
+   CARD HEADER
+===================================================== */
+
+.p-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 24px;
+    border-bottom: 1px solid #edf2f7;
+    background: #ffffff;
+}
+
+    .p-card-header h4 {
+        margin: 0;
+        font-size: 20px;
+        font-weight: 700;
+        color: #0c2d57;
+        letter-spacing: .2px;
+    }
+
+/* =====================================================
+   VIEW BUTTON
+===================================================== */
+
+.view-btn {
+    border: none;
+    outline: none;
+    background: linear-gradient(90deg, #2a86c8,#56b5e8);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .25s ease;
+    height: 35px;
+    width: 90px;
+}
+
+    .view-btn:hover {
+        background: #1d4ed8;
+        transform: translateY(-2px);
+    }
+
+/* =====================================================
+   TABLE
+===================================================== */
+
+.p-table thead th:first-child {
+    border-top-left-radius: 14px;
+}
+
+.p-table thead th:last-child {
+    border-top-right-radius: 14px;
+}
+
+.p-table-wrapper {
+    width: 98%;
+    overflow-x: auto;
+    margin: 0 auto;
+    padding-bottom: 6px;
+   
+
+}
+
+.p-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+    /* HEADER */
+
+    .p-table thead {
+         background: #f4faff;
+         color: #1e3a5f;
+         bottom:#eaf2f8;
+    }
+
+        .p-table thead th {
+            padding: 20px;
+            text-align: left;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+    /* BODY */
+
+    .p-table tbody td {
+        padding: 18px;
+        border-bottom: 1px solid #edf2f7;
+        font-size: 15px;
+        color: #334155;
+        vertical-align: middle;
+    }
+
+    .p-table tbody tr:last-child td {
+        border-bottom: none;
+    }
+
+    .p-table tbody tr {
+        transition: .25s;
+    }
+
+        .p-table tbody tr:hover {
+            background: #f8fbff;
+        }
+
+/* =====================================================
+   DOCTOR INFO
+===================================================== */
+
+.p-doctor-info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.p-doctor-avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: #e8f1ff;
+    color: #2563eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+
+.p-doctor-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+/* =====================================================
+   SPECIALTY BADGE
+===================================================== */
+
+.p-specialty-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 18px;
+    background: #dbeafe;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* =====================================================
+   STATUS BADGES
+===================================================== */
+.p-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+    /* Pending */
+    .p-status.pending {
+        background: #FEF3C6;
+        color: #B45309;
+    }
+
+    /* Confirmed */
+    .p-status.confirmed {
+        background: #DBEAFE;
+        color: #1D4ED8;
+    }
+
+    /* Completed */
+    .p-status.completed {
+        background: #DCFCE7;
+        color: #15803D;
+    }
+
+    /* Cancelled */
+    .p-status.cancelled {
+        background: #FEE2E2;
+        color: #B91C1C;
+    }
+/* =====================================================
+   EMPTY STATE
+===================================================== */
+
+.p-empty {
+    padding: 40px;
+    text-align: center;
+    color: #64748b;
+    font-size: 15px;
+}
+
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .p-card-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .view-btn {
+        align-self: flex-end;
+    }
+
+    .p-table {
+        min-width: 700px;
+    }
+}

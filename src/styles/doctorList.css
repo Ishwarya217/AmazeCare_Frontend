@@ -1,0 +1,130 @@
+/* Main Card */
+
+.ba-doctor-list {
+    height:750px;
+    width: 100%;
+    background: #ffffff;
+    border-radius: 18px;
+    border: 1px solid #e7edf6;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* Header */
+
+.ba-doctor-header {
+    padding: 22px 24px 2px;
+}
+
+    .ba-doctor-header h2 {
+        margin: 0;
+        font-size: 24px;
+        font-weight: 700;
+        color: #0c2d57;;
+    }
+
+    .ba-doctor-header p {
+        margin-top: 0;
+        color: #64748b;
+        font-size: 14px;
+        margin-bottom:2px;
+    }
+
+/* Search */
+
+.ba-search-filter {
+    display: flex;
+    gap: 15px;
+    padding: 18px 24px;
+    border-bottom: 1px solid #eef2f7;
+}
+
+.ba-search-box {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f8fafc;
+    border: 1px solid #dbe4ee;
+    border-radius: 12px;
+    padding: 0 14px;
+    height: 42px;
+}
+
+    .ba-search-box svg {
+        color: #94a3b8;
+        font-size: 15px;
+    }
+
+    .ba-search-box input {
+        flex: 1;
+        border: none;
+        outline: none;
+        background: transparent;
+        font-size: 14px;
+        color: #1f2937;
+    }
+
+.ba-search-filter select {
+    font-weight:500;
+    width: 180px;
+    height: 42px;
+    border-radius: 12px;
+    border: 1px solid #dbe4ee;
+    background: #fff;
+    padding: 0 14px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #374151;
+}
+
+    .ba-search-filter select:focus,
+    .ba-search-box {
+        outline: none;
+    }
+
+/* Doctor List */
+
+.ba-doctor-scroll {
+    flex: 1;
+    max-height: 650px;
+    overflow-y: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+    /* Scrollbar */
+
+    .ba-doctor-scroll::-webkit-scrollbar {
+        width: 8px;
+    }
+
+    .ba-doctor-scroll::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 20px;
+    }
+
+    .ba-doctor-scroll::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+/* Empty */
+
+.ba-empty,
+.ba-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    height: 180px;
+    color: #64748b;
+    font-size: 15px;
+}
+
+    .ba-loading svg {
+        color: #0c2d57;
+    }

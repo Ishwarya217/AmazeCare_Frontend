@@ -1,0 +1,20 @@
+.ba-page {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    width: 100%;
+}
+
+.ba-book-container {
+    display: grid;
+    grid-template-columns: 44% 56%;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+@media (max-width: 1100px) {
+
+    .ba-book-container {
+        grid-template-columns: 1fr;
+    }
+}

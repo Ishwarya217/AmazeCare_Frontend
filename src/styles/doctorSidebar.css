@@ -1,0 +1,94 @@
+.d-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 290px;
+    height: 100vh;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 15px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+/* Logo */
+
+.d-sidebar-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 18px 15px 24px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+    .d-sidebar-logo img {
+        width: 235px;
+        height: auto;
+        object-fit: contain;
+        border-radius:8px;
+    }
+
+/* Links */
+
+.d-sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    border-radius: 12px;
+    color:#4b5f74;;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all .25s ease;
+    margin-bottom: 4px;
+}
+
+.d-icon {
+    font-size: 20px;
+    min-width: 20px;
+}
+
+.d-sidebar-link:hover {
+    background: #f2f9fe;
+    transform: translateX(4px);
+}
+
+/* Active */
+
+.d-sidebar-link.active {
+    background:linear-gradient(90deg,#2A86C8,#56B5E8);
+    color:white;
+    border-radius:14px;
+    box-shadow: 0 4px 4px rgba(30,94,255,.35);
+}
+.d-sidebar-link.inactive {
+    background:white;
+    color:#334155;    
+}
+/* Logout */
+
+.d-logout {
+    margin-top: 300px;
+    background: linear-gradient(90deg,#2A86C8,#56B5E8);
+    color: #ffffff;
+    
+}
+
+    .d-logout:hover {
+        background: #1e5eff;
+        transform: none;
+    }
+
+/* Scrollbar */
+
+.d-sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.d-sidebar::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,.25);
+    border-radius: 10px;
+}

@@ -1,0 +1,160 @@
+.medcard-container {
+    width: 540px;
+    max-width: 540px;
+    min-height: 560px;
+    margin: 0 auto;
+    background: #fff;
+    border: 1px solid #e7edf6;
+    border-radius: 18px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    box-shadow: 0 8px 20px rgba(15,23,42,.06);
+    transition: all .3s ease;
+}
+
+    .medcard-container:hover {
+        transform: translateY(-5px);
+        border-color: #2563eb;
+        box-shadow: 0 16px 34px rgba(37,99,235,.15);
+    }
+
+/* Header */
+.medcard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #eef2f7;
+}
+
+    .medcard-header h3 {
+        margin: 0;
+        font-size: 22px;
+        color: #0c2d57;
+        font-weight: 700;
+    }
+
+.medcard-date {
+    margin-top: 6px;
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* Body */
+
+.medcard-body {
+    flex :1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.medcard-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 12px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+    .medcard-row span {
+        width: 120px;
+        flex-shrink: 0;
+        color: #64748b;
+        font-size: 15px;
+        font-weight: 600;
+    }
+
+    .medcard-row strong {
+        flex: 1;
+        text-align: left;
+        color: #1e293b;
+        line-height: 1.6;
+        font-size: 15px;
+        font-weight: 500;
+        word-break: break-word;
+        overflow-wrap: anywhere;
+    }
+
+/* Footer */
+
+.medcard-actions {
+    margin-top: 10px;
+    display: flex;
+    gap: 14px;
+}
+
+.medcard-btn {
+    flex: 1;
+    height: 46px;
+    border: none;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+/* Prescription */
+
+.prescription-btn {
+    background: #2A86C8;
+    color: white;
+}
+
+    .prescription-btn:hover:not(:disabled) {
+        background: #2563eb;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 22px rgba(37,99,235,.25);
+    }
+
+/* Recommended Test */
+
+.test-btn {
+    background: #eef4ff;
+    color: #2563eb;
+    border: 1px solid #dbeafe;
+}
+
+    .test-btn:hover:not(:disabled) {
+        background: #2563eb;
+        color: white;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 22px rgba(37,99,235,.20);
+    }
+
+.medcard-btn:disabled {
+    background: #cbd5e1;
+    color: white;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Responsive */
+
+@media (max-width:768px) {
+
+    .medcard-container {
+        padding: 18px;
+    }
+
+    .medcard-row {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+        .medcard-row strong {
+            text-align: left;
+        }
+
+    .medcard-actions {
+        flex-direction: column;
+    }
+
+    .medcard-btn {
+        width: 100%;
+    }
+}

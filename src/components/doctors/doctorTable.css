@@ -1,0 +1,168 @@
+/* ===========================
+   DOCTOR TABLE
+=========================== */
+
+.ad-doctor-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+}
+
+.ad-doctor-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+    /* Header */
+
+    .ad-doctor-table thead {
+        background: #f4faff;
+         color: #203f68;
+         bottom:#eaf2f8;
+    }
+
+    .ad-doctor-table th,
+    .ad-doctor-table td {
+        padding: 20px 20px;
+        text-align: left;
+        vertical-align: middle;
+        padding-left: 32px;
+        padding-right: 32px;
+    }
+
+    .ad-doctor-table th {
+        font-size: 16px;
+        font-weight: 700;
+        letter-spacing: 0.3px;
+        
+    }
+    .ad-doctor-table thead th:first-child {
+        border-top-left-radius: 18px;
+    }
+
+    .ad-doctor-table thead th:last-child {
+        border-top-right-radius: 18px;
+    }
+    .ad-doctor-table th:first-child,
+    .ad-doctor-table td:first-child {
+        padding-left: 34px;
+    }
+
+    /* Last column - Actions */
+    .ad-doctor-table th:last-child,
+    .ad-doctor-table td:last-child {
+        padding-right: 34px;
+    }
+
+    /* Body */
+
+    .ad-doctor-table td {
+        padding: 18px 20px;
+        font-size: 15px;
+        color: #374151;
+        border-bottom: 1px solid #eef2f7;
+        vertical-align: middle;
+    }
+
+    .ad-doctor-table tbody tr {
+        transition: all .25s ease;
+    }
+
+        .ad-doctor-table tbody tr:hover {
+            background: #f8fbff;
+        }
+
+/* Doctor */
+
+.ad-doctor-info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.ad-doctor-avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: #e7f1ff;
+    color: #2563eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.ad-doctor-info h4 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+/* Specialty Badge */
+
+.ad-specialty-badge {
+    display: inline-block;
+    padding: 7px 16px;
+    background: #e0f2fe;
+    color: #0369a1;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Action Buttons */
+
+.ad-action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.ad-edit-btn,
+.ad-delete-btn {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: .25s ease;
+    font-size: 15px;
+}
+
+.ad-edit-btn {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+    .ad-edit-btn:hover {
+        background: #2563eb;
+        color: #ffffff;
+        transform: translateY(-2px);
+    }
+
+.ad-delete-btn {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+    .ad-delete-btn:hover {
+        background: #dc2626;
+        color: #ffffff;
+        transform: translateY(-2px);
+    }
+
+/* Empty State */
+
+.ad-no-data {
+    text-align: center;
+    padding: 45px;
+    color: #64748b;
+    font-size: 16px;
+}

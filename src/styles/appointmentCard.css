@@ -1,0 +1,88 @@
+.appointment-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+    .appointment-card:hover {
+        transform: translateY(-5px);
+    }
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+    .card-header h3 {
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+.specialty {
+    margin: 5px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.date {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #444;
+}
+
+/* STATUS BADGES */
+.status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+    .status.completed {
+        background: #e6f7ee;
+        color: #28a745;
+    }
+
+    .status.confirmed {
+        background: #e6f0ff;
+        color: #007bff;
+    }
+
+    .status.pending {
+        background: #fff4e5;
+        color: #ff9800;
+    }
+
+    .status.cancelled {
+        background: #ffe6e6;
+        color: #dc3545;
+    }
+
+/* BUTTON */
+.card-actions {
+    margin-top: 15px;
+}
+
+.cancel-btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff4d4d, #d93636);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    .cancel-btn:hover {
+        opacity: 0.9;
+    }
+
+.disabled-text {
+    color: #aaa;
+    font-size: 13px;
+}

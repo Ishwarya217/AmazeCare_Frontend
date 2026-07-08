@@ -1,0 +1,471 @@
+*{
+     font-family:"Segoe UI"
+}
+.container {
+    min-height: 100vh;
+    background: #f5f6fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.authWrapper {
+    width: 1120px;
+    height: 700px;
+    background: #F0F4FD;
+    border-radius: 10px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 70px;
+    overflow: hidden;
+}
+
+.logoSection {
+    position: absolute;
+    top: 18px;
+    left: 22px;
+}
+
+.logo {
+    height:55px;
+    width: 210px;
+    border-radius:10px;
+}
+
+.left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+    .left img {
+        width: 520px;
+        max-width: 100%;
+        object-fit: contain;
+    }
+
+.right {
+    width: 400px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.04);
+    border: 1px solid #ececec;
+}
+
+.cardHeader {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 6px;
+    font-family: "Segoe UI";
+}
+
+.cardLogoImg {
+    width: 155px;
+}
+
+.cardSubTitle {
+    text-align: center;
+    font-size: 13px;
+    color: #737373;
+    margin-bottom: 18px;
+    font-family: "Segoe UI";
+}
+
+.roleLabel {
+    font-size: 14px;
+    font-weight:500;
+    color: #666;
+    margin-bottom: 8px;
+    font-family:"Segoe UI";
+}
+
+.roleContainer {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.roleBtn {
+    border: 1px solid #dbe1ec;
+    background: white;
+    color: #5f6368;
+    border-radius: 18px;
+    font-size: 14px;
+    padding: 5px 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    height:30px;
+    width:80px;
+}
+
+.active {
+    background: #eef4ff;
+    border: 1px solid #3b82f6;
+    color: #2563eb;
+    font-weight:500;
+}
+
+.inputGroup {
+    margin-bottom: 14px;
+}
+
+    .inputGroup label {
+        font-size: 14px;
+        font-weight: 500;
+        color: #666;
+        display: block;
+        color: #444;
+        margin-bottom: 5px;
+    }
+
+    .inputGroup input {
+        width: 100%;
+        height: 34px;
+        border: 1px solid #e0e5ee;
+        border-radius: 6px;
+        padding: 0 12px;
+        font-size: 14px;
+        outline: none;
+        box-sizing: border-box;
+        background: #fff;
+        font-weight: 500;
+    }
+
+        .inputGroup input::placeholder {
+            color: #b3b3b3;
+            font-size: 14px;
+            font-weight:400;
+        }
+
+        .inputGroup input:focus {
+            border-color: #2563eb;
+        }
+
+.passwordRow {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+    .passwordRow label {
+        font-size: 14px;
+        font-weight: 500;
+        color: #666;
+    }
+
+.forgotLink {
+    font-size: 12px;
+    color: #666;
+    cursor: pointer;
+}
+
+.primaryBtn {
+    width: 100%;
+    height: 36px;
+    border: none;
+    border-radius: 5px;
+    background: #2166d8;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 5px;
+    padding-top: 5px;
+    padding-bottom: 11px;
+    
+}
+
+    .primaryBtn:hover {
+        background: #1858c2;
+    }
+
+.link {
+    margin-top: 12px;
+    text-align: center;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+    .link span {
+        color: #2563eb;
+        cursor: pointer;
+        font-weight:600;
+    }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 14px;
+}
+
+.textarea {
+    width: 100%;
+    min-height: 90px;
+    padding: 10px;
+    border: 1px solid #e0e5ee;
+    border-radius: 6px;
+    resize: none;
+    box-sizing: border-box;
+}
+
+@media (max-width: 992px) {
+
+    .authWrapper {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        padding: 80px 30px 30px;
+        gap: 30px;
+    }
+
+    .left img {
+        width: 400px;
+    }
+
+    .right {
+        width: 100%;
+        max-width: 400px;
+    }
+}
+.errorMessage {
+    margin-top: 8px;
+    margin-bottom: 12px;
+    color: #dc2626;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+@media (max-width: 576px) {
+
+    .left {
+        display: none;
+    }
+
+    .authWrapper {
+        padding: 70px 20px 20px;
+    }
+
+    .right {
+        width: 100%;
+        padding: 22px;
+    }
+
+    .logo {
+        width: 130px;
+    }
+
+    .roleContainer {
+        flex-wrap: wrap;
+    }
+}
+
+.registerLeft {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.registerIllustration {
+    width: 420px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.registerCard {
+    width: 500px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #ececec;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.04);
+    padding: 22px;
+}
+
+.registerTitle {
+    font-family:"Segoe UI";
+    font-size: 20px;
+    font-weight: 700;
+    color: #444;
+    margin-bottom: 6px;
+    text-align:center;
+}
+
+.registerSubtitle {
+    font-family: "Segoe UI";
+    font-size: 14px;
+    color: #9a9a9a;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.registerCard .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 25px;
+}
+
+.registerCard .inputGroup {
+    margin-bottom: 5px;
+}
+
+    .registerCard .inputGroup label {
+        display: block;
+        font-size: 14px;
+        color: #666;
+        margin-bottom: 5px;
+        font-family: "Segoe UI";
+    }
+
+.registerCard input,
+.registerCard select {
+    width: 100%;
+    height: 34px;
+    border: 1px solid #dfe5ee;
+    border-radius: 6px;
+    padding: 0 10px;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+    background: white;
+    font-weight: 500;
+    font-family: "Segoe UI";
+}
+
+    .registerCard input::placeholder {
+        letter-spacing: 0.5px;
+        color: #b6b6b6;
+        font-size: 13px;
+        font-family: "Segoe UI";
+    }
+
+.registerCard select {
+    color: #7d7d7d;
+}
+
+    .registerCard input:focus,
+    .registerCard select:focus {
+        border-color: #2563eb;
+    }
+
+.addressGroup {
+    margin-top: 14px;
+}
+
+    .addressGroup label {
+        display: block;
+        font-size: 14px;
+        color: #666;
+        font-weight: 500;
+        margin-bottom: 5px;
+        font-family: "Segoe UI";
+    }
+
+    .addressGroup input {
+        width: 100%;
+        height: 34px;
+        border: 1px solid #dfe5ee;
+        border-radius: 6px;
+        padding: 0 10px;
+        box-sizing: border-box;
+        font-size: 14px;
+    }
+        .addressGroup input::placeholder {
+            letter-spacing: 0.5px;
+            color: #b6b6b6;
+            font-size: 13px;
+            font-weight:400;
+        }
+
+.dateInput {
+    width: 100%;
+    height: 34px;
+    border: 1px solid #dfe5ee;
+    border-radius: 6px;
+    padding: 0 10px;
+    font-size: 11px;
+    box-sizing: border-box;
+}
+
+.loginLink {
+    margin-top: 12px;
+    text-align: center;
+    font-size: 14px;
+    color: #9a9a9a;
+}
+
+    .loginLink span {
+        font-size:15px;
+        color: #2563eb;
+        cursor: pointer;
+        font-weight: 600;
+    }
+
+.registerCard .primaryBtn {
+    font-family:'Segoe UI';
+    margin-top: 14px;
+    width: 100%;
+    height: 36px;
+    background: #2166d8;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+    .registerCard .primaryBtn:hover {
+        background: #1b57b8;
+    }
+
+.fieldError {
+    color: #dc2626;
+    font-size: 12px;
+    margin-top: 2px;
+    font-weight: 500;
+}
+
+.inputError {
+    border: 1px solid #dc2626 !important;
+    background: #fff5f5;
+}
+
+    .inputError:focus {
+        border-color: #dc2626 !important;
+        box-shadow: 0 0 0 3px rgba(220,38,38,.12);
+    }
+@media (max-width: 992px) {
+
+    .registerCard {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .registerIllustration {
+        width: 350px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .registerLeft {
+        display: none;
+    }
+
+    .registerCard {
+        width: 100%;
+        padding: 20px;
+    }
+
+        .registerCard .grid {
+            grid-template-columns: 1fr;
+        }
+}

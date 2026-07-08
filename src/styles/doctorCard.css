@@ -1,0 +1,139 @@
+.doctor-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    height: 125px;
+    padding: 16px 20px;
+    background: #ffffff;
+    border: 1px solid #e7edf6;
+    border-radius: 18px;
+    cursor: pointer;
+    transition: all .28s ease;
+}
+
+    .doctor-card:hover {
+        transform: translateY(-4px);
+        border-color: #2563eb;
+        box-shadow: 0 12px 28px rgba(37,99,235,.12);
+    }
+
+    .doctor-card.selected {
+        border: 2px solid #2563eb;
+        background: #f8fbff;
+        box-shadow: 0 12px 28px rgba(37,99,235,.18);
+    }
+
+/* Left */
+
+.doc-left {
+    flex: 0 0 60px;
+}
+
+    .doc-left img {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #edf2f7;
+    }
+
+/* Center */
+
+.doc-center {
+    padding-top:8px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow:hidden;
+}
+
+    .doc-center h4 {
+        font-size: 15px;
+        font-weight: 700;
+        color: #0c2d57;
+        white-space:nowrap;
+        overflow: hidden;
+        text-overflow:ellipsis;
+    }
+
+.doc-specialty {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 0px;
+    color: #2563eb;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom:2px;
+}
+
+.doc-exp {
+    margin-top: 0px;
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 2px;
+}
+
+.status {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 0;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+    .status.available {
+        background: #dcfce7;
+        color: #16a34a;
+    }
+
+    .status.unavailable {
+        background: #fee2e2;
+        color: #dc2626;
+    }
+
+/* Right */
+
+.doc-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+    .doc-right button {
+        min-width: 120px;
+        height: 44px;
+        border: none;
+        border-radius: 10px;
+        background: #2563eb;
+        color: #fff;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all .25s ease;
+    }
+
+        .doc-right button:hover {
+            background: #2563eb;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 18px rgba(37,99,235,.25);
+        }
+
+        .doc-right button:active {
+            transform: scale(.97);
+        }
+
+        .doc-right button:disabled {
+            background: #16a34a;
+            cursor: default;
+            box-shadow: none;
+        }
+
+            .doc-right button:disabled:hover {
+                background: #16a34a;
+                transform: none;
+            }
