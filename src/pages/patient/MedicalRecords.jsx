@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import PatientLayout from "../../components/patient/PatientLayout";
+import PatientLayout from "../../components/patient/patientLayout";
 import MedicalRecordCard from "../../components/patient/MedicalRecordCard";
 import { getMyMedicalRecords } from "../../services/medicalRecordService";
 import { FaSearch } from "react-icons/fa";
