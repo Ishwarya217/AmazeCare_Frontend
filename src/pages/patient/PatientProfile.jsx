@@ -3,7 +3,7 @@ import {
     getPatientProfile,
     updatePatientProfile
 } from "../../services/patientService";
-import PatientLayout from "../../components/patient/PatientLayout";
+import PatientLayout from "../../components/patient/patientLayout";
 import "../../styles/patientProfile.css";
 import { FaUser, FaCheckCircle } from "react-icons/fa";
 
