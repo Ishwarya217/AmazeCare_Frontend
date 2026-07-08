@@ -1,4 +1,4 @@
-import "../../styles/recommendedTestModal.css";
+import "../../styles/RecommendedTestModal.css";
 import {
     FaTimes,
     FaFlask,
