@@ -6,7 +6,7 @@ import Register from "./pages/Auth/Register";
 import Dashboard from "./pages/admin/Dashboard";
 import ManageDoctors from "./pages/admin/ManageDoctors";
 import AppointmentsList from "./pages/admin/AppointmentsList";
-import PatientDashboard from "./pages/patient/patientDashboard";
+import PatientDashboard from "./pages/patient/PatientDashboard";
 import BookAppointment from "./pages/patient/BookAppointment";
 import MyAppointments from "./pages/patient/MyAppointments";
 import MedicalRecords from "./pages/patient/MedicalRecords";
