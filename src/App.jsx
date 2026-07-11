@@ -3,20 +3,24 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
 import Login from "./pages/Auth/Login";
 import Register from "./pages/Auth/Register";
+
 import Dashboard from "./pages/admin/Dashboard";
 import ManageDoctors from "./pages/admin/ManageDoctors";
 import AppointmentsList from "./pages/admin/AppointmentsList";
+
+import SystemSettings from "./pages/admin/SystemSettings";
+import Reports from "./pages/admin/Reports";
+
 import PatientDashboard from "./pages/patient/PatientDashboard";
 import BookAppointment from "./pages/patient/BookAppointment";
 import MyAppointments from "./pages/patient/MyAppointments";
 import MedicalRecords from "./pages/patient/MedicalRecords";
+import PatientProfile from "./pages/patient/PatientProfile";
+
 import DoctorDashboard from "./pages/doctor/DoctorDashboard";
 import ManageAppointments from "./pages/doctor/ManageAppointments";
 import Consultation from "./pages/doctor/Consultation";
 import PatientHistory from "./pages/doctor/PatientHistory";
-import SystemSettings from "./pages/admin/SystemSettings";
-import Reports from "./pages/admin/Reports";
-import PatientProfile from "./pages/patient/PatientProfile";
 import DoctorProfile from "./pages/doctor/DoctorProfile";
 
 import { ToastContainer } from "react-toastify";

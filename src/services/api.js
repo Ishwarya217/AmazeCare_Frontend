@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-    baseURL: "http://localhost:5093/api/v1",
+    baseURL: "http://amazecare-backend.eba-ppjuk7bg.ap-south-1.elasticbeanstalk.com",
 });
 
 // Attach token automatically
